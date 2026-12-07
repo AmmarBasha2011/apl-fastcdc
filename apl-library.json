@@ -2,7 +2,7 @@
   "name": "fastcdc",
   "package": "fastcdc",
   "version": "1.0.0",
-  "title": "مكتبة fastcdc — مكتبة fastcdc للغة APL للغة APL",
+  "title": "مكتبة fastcdc للغة APL",
   "description": "مكتبة fastcdc للغة APL. كلمات عربية للغة APL تلف حزمة fastcdc.",
   "entry": "fastcdc_funcs.py",
   "license": "PSF-2.0",

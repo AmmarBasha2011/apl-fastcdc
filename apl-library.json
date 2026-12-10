@@ -1,20 +1,20 @@
 {
-  "name": "fastcdc",
-  "package": "fastcdc",
-  "version": "1.0.0",
-  "title": "مكتبة fastcdc للغة APL",
-  "description": "مكتبة fastcdc للغة APL. كلمات عربية للغة APL تلف حزمة fastcdc.",
-  "entry": "fastcdc_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "fastcdc"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "fastcdc"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-fastcdc"
+ "name": "fastcdc",
+ "package": "fastcdc",
+ "version": "1.0.0",
+ "title": "مكتبة fastcdc للغة APL",
+ "description": "تقسيم الملفات إلى قطع بحسب المحتوى بأسماء عربية: تحديد حجم القطعة وحسابه.",
+ "entry": "fastcdc_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "fastcdc"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "fastcdc"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-fastcdc"
 }
